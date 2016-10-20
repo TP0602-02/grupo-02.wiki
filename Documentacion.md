@@ -52,18 +52,24 @@ Cambios realizados para la segunda iteración.
 #### Clases
 
 * Puzzle
+![](https://s16.postimg.org/j2mrow6h1/TP_tecnicas_Puzzle_y_board.jpg)
 
 * Rules
+![](https://s16.postimg.org/iolfpamdh/TP_Tecnicas_de_dise_o_Rules.jpg)
 
 * Cell
+![](https://s16.postimg.org/wyzleis3p/TP_Tecnicas_Cell.jpg)
 
 * View y Controller
+![](https://s16.postimg.org/7u8l13sn9/TP_Tecnicas_Controller_y_View.jpg)
 
 #### Secuencia
 
 * Jugada Ganadora
+![](https://s16.postimg.org/t17qbdfwl/Diagramas_de_secuencia_movimiento_ganador.jpg)
 
 * Puzzle generator
+![](https://s16.postimg.org/r5ky07r2d/Diagrama_de_secuencia_puzzlegenerator.jpg)
 
 Package Board:
 
