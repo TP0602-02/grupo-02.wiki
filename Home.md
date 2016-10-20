@@ -1,5 +1,9 @@
 # Grupo 02 - Wiki
 
-## Explicación del diseño
+## Trabajo Práctico: Nikoli Games
 
-En la primera iteración utilizamos para la validación de las reglas de juego una Chain of Responsibility con 
+* [Explicación del diseño](https://github.com/TP0602-02/grupo-02/wiki/Documentacion)
+
+* [Diagrama de clases - Iteración 1](https://github.com/TP0602-02/grupo-02/wiki/Diagrama-de-clases-It1)
+
+* [Diagrama de clases - Iteración 2](https://github.com/TP0602-02/grupo-02/wiki/Diagrama-de-clases-It2)
