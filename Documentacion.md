@@ -1,15 +1,4 @@
-# Técnicas de diseño Iteración 2
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo-fiuba_big.png/600px-Logo-fiuba_big.png)
-
-### Explicación del diseño
-
-### Diseño del modelo
-
-### Diseño del código 
-
-
-
+# Técnicas de diseño - Iteración 2
 
 ## Explicación del Diseño. 
 Cambios realizados para la segunda iteración.
@@ -47,29 +36,6 @@ Cambios realizados para la segunda iteración.
   Por otro lado, el CircuitVerificator es una clase abstracta que define métodos para verificar si los valores ingresados forman un circuito cerrado. Se tienen distintos tipos de verificadores: circuitos con bordes, sin bordes y diagonales para abarcar los casos más generales. Se decidió utilizar la herencia ya que todas estas clases tienen los mismos atributos y muchos métodos en común.
 
   Para facilitar la iteración y el proceso de encontrar circuitos, se realizó una clase llamada BoardIteratorConnections que es quien conoce cómo moverse a través de las conexiones ingresadas. 
-
-### Diagramas:
-#### Clases
-
-* Puzzle
-![](https://s16.postimg.org/j2mrow6h1/TP_tecnicas_Puzzle_y_board.jpg)
-
-* Rules
-![](https://s16.postimg.org/iolfpamdh/TP_Tecnicas_de_dise_o_Rules.jpg)
-
-* Cell
-![](https://s16.postimg.org/wyzleis3p/TP_Tecnicas_Cell.jpg)
-
-* View y Controller
-![](https://s16.postimg.org/7u8l13sn9/TP_Tecnicas_Controller_y_View.jpg)
-
-#### Secuencia
-
-* Jugada Ganadora
-![](https://s16.postimg.org/t17qbdfwl/Diagramas_de_secuencia_movimiento_ganador.jpg)
-
-* Puzzle generator
-![](https://s16.postimg.org/r5ky07r2d/Diagrama_de_secuencia_puzzlegenerator.jpg)
 
 ## Descripción del modelo
 
