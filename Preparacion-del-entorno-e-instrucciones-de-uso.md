@@ -1,4 +1,4 @@
-# Para preparar el entorno se necesita lo siguiente:
+# Para preparar el entorno se necesita
 
 1. Vesion Control: GIT
 2. IDE: Intellij IDEA
