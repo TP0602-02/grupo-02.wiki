@@ -71,6 +71,8 @@ Cambios realizados para la segunda iteración.
 * Puzzle generator
 ![](https://s16.postimg.org/r5ky07r2d/Diagrama_de_secuencia_puzzlegenerator.jpg)
 
+## Descripción del modelo
+
 Package Board:
 
 -   **Board**: Encargado de manejar las Cells y Regions del tablero.
