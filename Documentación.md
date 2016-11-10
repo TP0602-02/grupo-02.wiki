@@ -65,7 +65,7 @@ A continuación se detalla la organización de los paquetes para el modelo de ar
 Tanto CellController como PuzzleController heredan de BaseController. Esta clase abstracta contiene un T model y una V view que el controlador concreto debe definir en tiempo de compilación. De esta forma el controlador tiene “attacheados” su vista y modelo correspondientes. 
 El PuzzleController además de ejecutar las jugadas e iniciar la lógica de la validación de las reglas, se encarga de la creación de los CellControllers. Para mantener desacopladas la vista del modelo, pero que estos estén permanentemente actualizados, combinamos el patrón MVC con un patrón (cuyo nombre desconociamos, y nos lo brindó el ayudante Agustín) llamado Delegate. Así el Controller “escucha” mediante la implementación de Listeners que contiene la vista (como por ejemplo que acción hacer al clickear sobre un botón, sobre una celda, o el ingreso de datos, etc). El controller procesa la información consultando con el modelo que tiene asociado y luego actualiza la vista.
 
-![](http://imgur.com/a/fl3b6)
+![](http://i.imgur.com/xSf1tVQ.png)
 
 ## Clases que representan el dominio del problema
 
